@@ -1,0 +1,40 @@
+{
+  "booking": {
+    "patterns": [
+      "book appointment",
+      "schedule meeting",
+      "reserve slot",
+      "make reservation"
+    ],
+    "responses": [
+      "I'd be happy to help you book an appointment. What date works for you?",
+      "Let me help you schedule that. When would you prefer?"
+    ]
+  },
+  "product_info": {
+    "patterns": [
+      "product details",
+      "tell me about",
+      "specifications",
+      "features"
+    ],
+    "responses": [
+      "I can provide product information. Which product are you interested in?",
+      "What specific product would you like to know about?"
+    ]
+  },
+  "technical_support": {
+    "patterns": [
+      "technical issue",
+      "not working",
+      "error",
+      "bug",
+      "problem",
+      "troubleshoot"
+    ],
+    "responses": [
+      "I understand you're experiencing a technical issue. Can you describe the problem?",
+      "Let me help you troubleshoot. What exactly is happening?"
+    ]
+  }
+}
